@@ -1,0 +1,58 @@
+module
+
+public import Lower5T3S13Data
+public import ShuffleLowerSplit
+public import Lower5T3S13B13
+public import Lower5T3S13B14
+public import Lower5T3S13B15
+public import Lower5T3S13B20
+public import Lower5T3S13B24
+public import Lower5T3S13B27
+
+@[expose] public section
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+namespace Nightfall.Shuffle
+theorem profiles_Lower5T3S13 : checkProfiles labels5 28 (profileTest 5 3 cmp5 dual5_3_13) 3 13 [] = true := by
+  apply lower_profile_step
+  intro d hd hf
+  have h : d=0 ∨ d=1 ∨ d=2 ∨ d=3 ∨ d=4 ∨ d=5 ∨ d=6 ∨ d=7 ∨ d=8 ∨ d=9 ∨ d=10 ∨ d=11 ∨ d=12 ∨ d=13 ∨ d=14 := by omega
+  rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact check_Lower5T3S13B13
+  · exact check_Lower5T3S13B14
+  · exact check_Lower5T3S13B15
+  · have hfalse : firstInRun labels5 13 (13+3) = false := by decide +kernel
+    rw [hfalse] at hf
+    contradiction
+  · have hfalse : firstInRun labels5 13 (13+4) = false := by decide +kernel
+    rw [hfalse] at hf
+    contradiction
+  · have hfalse : firstInRun labels5 13 (13+5) = false := by decide +kernel
+    rw [hfalse] at hf
+    contradiction
+  · have hfalse : firstInRun labels5 13 (13+6) = false := by decide +kernel
+    rw [hfalse] at hf
+    contradiction
+  · exact check_Lower5T3S13B20
+  · have hfalse : firstInRun labels5 13 (13+8) = false := by decide +kernel
+    rw [hfalse] at hf
+    contradiction
+  · have hfalse : firstInRun labels5 13 (13+9) = false := by decide +kernel
+    rw [hfalse] at hf
+    contradiction
+  · have hfalse : firstInRun labels5 13 (13+10) = false := by decide +kernel
+    rw [hfalse] at hf
+    contradiction
+  · exact check_Lower5T3S13B24
+  · have hfalse : firstInRun labels5 13 (13+12) = false := by decide +kernel
+    rw [hfalse] at hf
+    contradiction
+  · have hfalse : firstInRun labels5 13 (13+13) = false := by decide +kernel
+    rw [hfalse] at hf
+    contradiction
+  · exact check_Lower5T3S13B27
+theorem positive_Lower5T3S13 : allDual (fun w => decide (0 < windowTotal 30 5 3 13 labels5 w)) dual5_3_13=true := by decide +kernel
+theorem checked5_3_13 : windowCheck 30 5 3 13 labels5 cmp5 dual5_3_13=true := lower_window_assemble positive_Lower5T3S13 profiles_Lower5T3S13
+#print axioms checked5_3_13
+
+end Nightfall.Shuffle

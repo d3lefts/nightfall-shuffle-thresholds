@@ -1,0 +1,15 @@
+Historical proof pins: original Lean 4.36.0-rc2, exact CI source artifacts.
+All seven core source modules match the final source-of-record pin; shared
+upper and N4 lower modules checked byte-for-byte against their own CI pins.
+Both upper strengthened source hashes match archived input manifests and the
+original splitter reproduced the exact plan. Every lower module hash matched
+its archived source manifest. Source-only port keeps original theorem bodies,
+except disjoint namespacing of generated upper clause/proof-pair identifiers.
+Exact local Lean 4.34.0 smoke build exited 0 on:
+  ShuffleCore, ShuffleBoolean, ShuffleGeometry, ShuffleLower, ShufflePair,
+  ShuffleBounded, ShuffleLowerSplit, PalomarDefinitions, PalomarBridge
+and the sampled upper and lower generated modules in PORT_SMOKE_LEAN434.log.
+Challenge.lean compiled with precisely six intentional sorry warnings.
+New full Lean 4.36.0 target build, official Comparator, and external kernels
+remain pending, to be run on the immutable public candidate. Do not treat
+these local smoke builds as end-to-end port or registry certification.

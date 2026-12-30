@@ -1,0 +1,63 @@
+[
+  {
+    "path": "ShuffleLowerSplit.lean",
+    "sha256": "934fe0cd502495fe602d5b9bb47266f84ad30434e3d5de4947e73515eacdf63f",
+    "source_pin": "d02b28103b9c239b22eed24dd19fe02b01e462e3"
+  },
+  {
+    "path": "ShuffleBounded.lean",
+    "sha256": "11cd574cd4e73b146978440aff52ad1a67ca6496d259401188bb721a357ee48c",
+    "source_pin": "d02b28103b9c239b22eed24dd19fe02b01e462e3"
+  },
+  {
+    "path": "ShufflePair.lean",
+    "sha256": "d6c0679ee89140a82bfa65040a8bc417250db95367a521bc538dae358e8ee955",
+    "source_pin": "d02b28103b9c239b22eed24dd19fe02b01e462e3"
+  },
+  {
+    "path": "ShuffleLower.lean",
+    "sha256": "bf7cd689f396a8b35acbb14b6ac1c64780f652be546edcc8be0edb0220a1015d",
+    "source_pin": "d02b28103b9c239b22eed24dd19fe02b01e462e3"
+  },
+  {
+    "path": "ShuffleGeometry.lean",
+    "sha256": "05eb4808afff6392752c4bbd5ccc09183358a0345b63452427fa42e93fb725e8",
+    "source_pin": "d02b28103b9c239b22eed24dd19fe02b01e462e3"
+  },
+  {
+    "path": "ShuffleBoolean.lean",
+    "sha256": "136933d1cfb31d8e1b89eb02f9864f89d09f322dd2e0a32c687a8e13da3203ed",
+    "source_pin": "d02b28103b9c239b22eed24dd19fe02b01e462e3"
+  },
+  {
+    "path": "ShuffleCore.lean",
+    "sha256": "b64a34ebfe6ce82591a825515d17729384dc3c210093c93168aa19aef432e8bd",
+    "source_pin": "d02b28103b9c239b22eed24dd19fe02b01e462e3"
+  },
+  {
+    "artifact": 15354540457,
+    "archive_sha256": "ec86501a6400aeac493bbc5884ffc2e165c698fdf63442f699d2f047b4c6dc27",
+    "original_source_sha256": "3589aaa773e6b54466207032bf7eeeba618414a8aa973dabcd757e235ec37e6e",
+    "plan_equal": true,
+    "source_pin": "86e86abb00aa1f63e4bb02ab4f9ba9ce22c1d80e"
+  },
+  {
+    "artifact": 15355106679,
+    "archive_sha256": "8601c8ffe15a2deec68c28b457793895172af8ff3608a949d3d5975bbf937f26",
+    "original_source_sha256": "fdbaddd29db80f8665f526efb02b330739280f492c8b3f5424212100ac20d7ea",
+    "plan_equal": true,
+    "source_pin": "86e86abb00aa1f63e4bb02ab4f9ba9ce22c1d80e"
+  },
+  {
+    "artifact": 15352149844,
+    "archive_sha256": "b02104abc40495254e8c075c1246186a74dc89cdd3041aeadd49f35121adb9ba",
+    "source_files": 26,
+    "manifest_verified": true
+  },
+  {
+    "artifact": 15357050683,
+    "archive_sha256": "610a9a4cce9690f419d779060169cf787efd588c0ea5a1c048ed165ee6f3f74e",
+    "source_files": 457,
+    "manifest_verified": true
+  }
+]

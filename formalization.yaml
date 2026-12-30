@@ -1,0 +1,80 @@
+version: "v0.4"
+project:
+  name: "Exact forcing thresholds for consecutive four- and five-shuffles"
+  description: >-
+    Every permutation of length 20 has a consecutive four-shuffle of order
+    two or three, and every permutation of length 31 has a consecutive
+    five-shuffle of order two, three, or four. Explicit avoiding permutations
+    of lengths 19 and 30 prove both thresholds exact for unrestricted
+    shuffle order. Each shuffle partitions a consecutive interval into
+    equally long subsequences with identical relative order.
+  authors: ["Devin J. Wright"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Devin J. Wright"]
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05A05", "05C55", "03B35"]
+sources:
+  - title: "Exact Forcing Thresholds for Consecutive Four- and Five-Shuffles in Permutations, v2.4"
+    authors: ["Devin J. Wright"]
+    id: "https://doi.org/10.5281/zenodo.24699759"
+    type: article
+    location: "Theorem 1.2, lower witnesses in Sections 5 and 6.2"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Published mathematics is licensed separately. This repository contains its formal proof source and a standalone comparator statement."
+  - title: "NIGHTFALL restricted-order certificate sources"
+    type: formalization
+    id: "https://github.com/d3lefts/d3lefts/tree/86e86abb00aa1f63e4bb02ab4f9ba9ce22c1d80e"
+    relationship: adapts
+    note: "Original Lean CI run 46370038285. Exact strengthened source artifacts 15354540457 and 15355106679, split plans checked byte-for-byte."
+  - title: "NIGHTFALL concrete lower witnesses"
+    type: formalization
+    id: "https://github.com/d3lefts/d3lefts/tree/9453c20bd7413e0ae51bcc1c982ad8a9da2b0905"
+    relationship: adapts
+    note: "N4 lower CI run 46367396799, source artifact 15352149844. All 26 module hashes match archived manifest."
+  - title: "NIGHTFALL split N5 lower witnesses and exact assembly"
+    type: formalization
+    id: "https://github.com/d3lefts/d3lefts/tree/d02b28103b9c239b22eed24dd19fe02b01e462e3"
+    relationship: adapts
+    note: "N5 lower/exact CI run 46376339414, source artifact 15357050683. All 457 source files match archived manifest."
+  - title: "Consecutive shuffle problem, factor graphs and pair-only matching bounds"
+    authors: ["David Bevan", "Andrew Elvey Price", "Stefan Felsner"]
+    id: "https://publications.mfo.de/bitstream/handle/mfo/4113/OWR_2024_06.pdf"
+    type: article
+    relationship: background
+    note: "Classical factor-graph/matching approach and prior pair-only bounds; no priority claim for the method."
+status:
+  scope: >-
+    Six precise theorems on consecutive shuffles over injective natural-valued
+    words, equivalent by standardization to permutations. Exact thresholds
+    cover all positive shuffle orders at least two; bounded upper claims use
+    orders at most three and four, respectively. The prior manuscript-wide
+    audit lists 104 declarations; this entry verifies only the six selected
+    endpoints and their full dependencies, not every other manuscript claim.
+    Historical terminal proofs passed Lean 4.36.0-rc2; this converted port uses
+    Lean 4.36.0, with full registry mechanical verification pending.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "ChatGPT multi-agent research and Lean proof workflow"
+      tool_setup: "Lean, integer exact-cover dual certificates, Boolean RUP proof reconstruction, Python source manifests"
+      prompting_notes: "Recover historical proof artifacts, preserve verified certificate data, then port to module-enabled Lean and independent statement definitions."
+  notes: "AI-assisted research led by Devin J. Wright. Exact model ID and cost not tracked."
+fidelity:
+  divergences: >-
+    Original proof terms and certificate data retained except disjoint
+    identifier namespaces for the two upper proofs, module-system headers
+    and imports. Challenge uses elementary existential block-partition
+    definitions; the Solution proves equivalence to the manuscript's
+    original structure definition. No SAT oracle, LP oracle, native_decide,
+    custom axiom, or unverified compiled object is in the submitted proof.
+review:
+  status: "self-assessed; historical kernel and independent finite checks"
+  reviewers: ["NIGHTFALL AI-assisted internal verification"]
+  notes: "No independent human peer review, Palomar registration, or universal shuffle-conjecture claim."
+acknowledgements: "The originators of the consecutive shuffle problem and their factor-graph/matching predecessors; Lean contributors; AI research assistance."

@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Nightfall.Shuffle.Palomar.four_bounded",
+    "Nightfall.Shuffle.Palomar.five_bounded",
+    "Nightfall.Shuffle.Palomar.four_exact",
+    "Nightfall.Shuffle.Palomar.five_exact",
+    "Nightfall.Shuffle.Palomar.four_avoider",
+    "Nightfall.Shuffle.Palomar.five_avoider"
+  ],
+  "definition_names": [
+    "Nightfall.Shuffle.Palomar.ShuffleOfOrder",
+    "Nightfall.Shuffle.Palomar.InjectiveWord",
+    "Nightfall.Shuffle.Palomar.HasShuffle",
+    "Nightfall.Shuffle.Palomar.Forces",
+    "Nightfall.Shuffle.Palomar.BoundedForces",
+    "Nightfall.Shuffle.Palomar.ExactThreshold"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
